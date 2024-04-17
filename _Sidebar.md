@@ -1,7 +1,7 @@
 ## Pyjeb
   * [Get Started](home)
   * [Controls](controls-configuration)
-  * [setup-and-control function](setup-and-control)
+  * [setup_and_control function](setup_and_control)
   * Variables and functions
     * [System variables](system-variables)
     * [Custom variables](custom-variables)
