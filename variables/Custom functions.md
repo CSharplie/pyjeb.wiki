@@ -1,4 +1,3 @@
-# Custom functions
 Use _functions_ parameter with a dictionary of function to add custom parametrized variables accessible with "$func.variable_name('\<parameter>')" syntax.
 
 _:warning: custom functions are evaluated on control_and_setup call_

@@ -1,4 +1,3 @@
-# Custom variables
 Use _variables_ parameter with a dictionary of scalar to add custom variables accessible with "$var.variable_name" syntax
 
 

@@ -1,5 +1,3 @@
-# setup_and_control function
-
 The function __control_and_setup__ is the only one to use in PyJeb. It use to apply controls and setup default and variables values.
 
 __Definition:__ control_and_setup(\<configuration>,

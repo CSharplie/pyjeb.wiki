@@ -1,5 +1,3 @@
-# system variables
-
 | Name           | Sample         | Description |
 |----------------|----------------|-------------|
 | $sys.timestamp | 20231218101000 | Return the current timestamp with format YYYYMMDDhhmmss
