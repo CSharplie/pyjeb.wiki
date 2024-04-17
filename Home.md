@@ -146,3 +146,4 @@ HR - Payroll:
 # Controls
 The controls are a list of dictionaries. Each dictionary is a control to apply on the configuration.
   
+See all about the structure in [controls page](controls-configuration)
