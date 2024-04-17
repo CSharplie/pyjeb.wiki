@@ -14,7 +14,7 @@ The main features of pyjeb are:
 1. Install PyJeb package
 2. Setup [control file](controls-configuration)
 3. Setup configuration file
-4. Call [control_and_setup](setup_and_control) function
+4. Call [control_and_setup](control_and_setup) function
 
 ## Install PyJeb
 Install from [PyPi](https://pypi.org/project/pyjeb/) package manager:
@@ -114,7 +114,7 @@ source.pattern = '*'
 target.path = '/Bronze/HR/Payroll'
 ```
 
-# setup_and_control function
+# control_and_setup function
 
 The function __control_and_setup__ is the only one to use in PyJeb. It use to apply controls and setup default and variables values.
 
