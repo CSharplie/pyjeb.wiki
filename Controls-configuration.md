@@ -11,7 +11,7 @@ Control configuration is settings use to ensure the configuration file is correc
 | default  | string | Default value is assigne if the node is not defined. If a default value is not defined then the node is mandatory
 | regex    | string | Regex is executed to check a specific format in a code value (like email, phone number, etc.)
 | validset |  list  | Validset is used to controle if a value is contains in a list. Can be a string or a regex
-| type |  string  | The type can be specified ton control the value and the value will be cast in the target type. <br> __Available values:__ string, integer, boolean, float, list, dict  <br> __Default value:__ string
+| type |  string  | The type can be specified ton control the value and the value will be cast in the target type. <br> __Available values:__ string, integer, boolean, decimal, list, dict  <br> __Default value:__ string
 
 # Exemple
 This exemple is an exemple (with yaml or json) of control file checking:
